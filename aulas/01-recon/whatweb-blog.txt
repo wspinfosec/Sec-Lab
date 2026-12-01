@@ -1,0 +1,1 @@
+http://192.168.56.10/blog/ [200 OK] Country[RESERVED][ZZ], HTML5, HTTPServer[Ubuntu Linux][nginx/1.28.3 (Ubuntu)], IP[192.168.56.10], MetaGenerator[WordPress 7.1.4], Script[application/json,importmap,module], Title[Sec Lab], UncommonHeaders[link], WordPress[7.1.4], nginx[1.28.3]
